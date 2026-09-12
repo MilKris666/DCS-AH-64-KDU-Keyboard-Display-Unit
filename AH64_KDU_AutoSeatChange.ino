@@ -246,12 +246,14 @@ static void applySeatLayout() {
 void onCpgKuDisplayChange(char* newValue) {
   if (status == 1) updateDisplay(newValue);
 }
-DcsBios::StringBuffer<22> cpgKuDisplayBuffer(AH_64D_CPG_KU_DISPLAY, onCpgKuDisplayChange);
+
+DcsBios::StringBuffer<22> cpgKuDisplayBuffer(AH_64D_CPG_KU_DISPLAY_A, onCpgKuDisplayChange);
 
 void onPltKuDisplayChange(char* newValue) {
   if (status == 0) updateDisplay(newValue);
 }
-DcsBios::StringBuffer<22> pltKuDisplayBuffer(AH_64D_PLT_KU_DISPLAY, onPltKuDisplayChange);
+
+DcsBios::StringBuffer<22> pltKuDisplayBuffer(AH_64D_PLT_KU_DISPLAY_A, onPltKuDisplayChange);
 
 // =======================================================
 // Setup / Loop
