@@ -5,7 +5,8 @@ Demo: https://www.youtube.com/shorts/Ty8EirI0Th0
 Apache in Action: https://www.youtube.com/watch?v=9mLxeqjQ68E&t=462s
 
 Here is my KDU (Keyboard Display Unit) for the DCS AH-64D Apache. The project includes files for 3D printing, laser engraving of the button labels, and, of course, the Arduino code. The KDU automatically switches between Pilot and Co-Pilot. 
-I engraved the labels with a laser, but I've added another version of the buttons where the labels are raised so they can be printed directly with a 3D printer.
+
+I engraved the labels with a laser, **but I've added another version of the buttons where the labels are raised so they can be printed directly with a 3D printer.**
 
 I used an Arduino MEGA 2560 and a SSD1322 SPI 256x64 green pixels OLED (4-Wire SPI Interface).
 
