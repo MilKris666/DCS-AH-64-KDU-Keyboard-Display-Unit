@@ -2,7 +2,7 @@
 
 Demo: https://www.youtube.com/shorts/Ty8EirI0Th0
 
-Apache in Action: https://www.youtube.com/watch?v=9mLxeqjQ68E&t=462s
+Apache in Action: [https://www.youtube.com/watch?v=9mLxeqjQ68E&t=462s](https://www.youtube.com/watch?v=9mLxeqjQ68E&t=122s)
 
 Here is my KDU (Keyboard Display Unit) for the DCS AH-64D Apache. The project includes files for 3D printing, laser engraving of the button labels, and, of course, the Arduino code. The KDU automatically switches between Pilot and Co-Pilot. 
 
