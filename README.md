@@ -21,5 +21,6 @@ Creative Commons Attribution-NonCommercial 4.0 International Public License
 **My projects have been downloaded thousands of times in the past. Providing the files and creating a guide is very time-consuming. I have decided to offer the 3D files only for a small fee from now on.** https://cults3d.com/de/modell-3d/gadget/ah-64d-kdu-keyboard-display-unit
 
 ![Alt text](KDU(1).jpg)
+![Alt text](KDU(0).jpg)
 ![Alt text](KDU(2).jpg)
 ![Alt text](KDU(5).jpg)
