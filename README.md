@@ -1,4 +1,4 @@
-![Alt text](KDU.jpg)
+![Alt text](images/KDU.jpg)
 
 Demo: https://www.youtube.com/shorts/Ty8EirI0Th0
 
@@ -19,6 +19,7 @@ Download the How-To.pdf to access the links!
 Creative Commons Attribution-NonCommercial 4.0 International Public License
 
 **My projects have been downloaded thousands of times in the past. Providing the files and creating a guide is very time-consuming. I have decided to offer the 3D files only for a small fee from now on.** https://cults3d.com/de/modell-3d/gadget/ah-64d-kdu-keyboard-display-unit
+
 
 ![Alt text](images/KDU_CAD_2.png)
 ![Alt text](images/KDU_CAD_1.png)
